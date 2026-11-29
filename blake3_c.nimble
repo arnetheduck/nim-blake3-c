@@ -1,6 +1,6 @@
 # Package
 
-version = "1.8.7.0" # last number is for blake3_c itself
+version = "1.8.8.0"
 author = "Jacek Sieka"
 description = "Nim bindings for the BLAKE3 C implementation"
 license = "Apache-2.0"

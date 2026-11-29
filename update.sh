@@ -5,8 +5,8 @@ cd -P -- "$(dirname -- "${BASH_SOURCE[0]}")"
 git diff --exit-code -- . ':(exclude)update.sh' > /dev/null || { echo "Commit changes before updating!" ; exit 1 ; }
 
 # https://github.com/BLAKE3-team/BLAKE3/releases
-VERSION="${1:-1.8.7}"
-HASH="${2:-f3149ec5bb5449af877ba20377a11008ff499fa2}"
+VERSION="${1:-1.8.8}"
+HASH="${2:-282d06646f0f47d90091e3413d0be2ba5bee3b1e}"
 
 API="https://api.github.com/repos/BLAKE3-team/BLAKE3"
 RAW="https://raw.githubusercontent.com/BLAKE3-team/BLAKE3"
